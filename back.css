@@ -1,0 +1,10 @@
+body{
+    background: url(borboleta.jpg);
+    color: rgb(173, 214, 250);
+    padding-left: 10px;
+    font-size:150%;
+    background-size: 1600px 950px;
+}
+h1{
+    color: darkcyan;
+}
